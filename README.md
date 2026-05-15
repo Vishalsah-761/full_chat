@@ -40,7 +40,6 @@ This project aims to provide a real-time chat experience that's both scalable an
 * **Backend:** Node.js, Express, MongoDB, Socket.io
 * **Frontend:** React, TailwindCSS
 * **Containerization:** Docker
-* **Orchestration:** Kubernetes (planned)
 * **Web Server:** Nginx
 * **State Management:** Zustand
 * **Authentication:** JWT
